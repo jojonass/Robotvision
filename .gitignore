@@ -182,3 +182,20 @@ wandb/
 # Distributed leaning
 hostfile.txt
 .deepspeed_env
+# Ignore the massive model weights and temp downloads
+google_download_temp/
+rdt-1b/
+
+# Ignore the 13GB container (you are downloading this separately)
+*.sif
+
+# Ignore hidden system/cache folders
+.apptainer/
+.cache/
+.local/
+
+# Ignore your environment folders
+.conda/
+.mamba/
+venv/
+env/
